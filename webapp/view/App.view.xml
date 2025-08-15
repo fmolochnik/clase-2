@@ -1,0 +1,6 @@
+<mvc:XMLView controllerName="clase-2.controller.App"
+    xmlns="sap.m"
+    xmlns:mvc="sap.ui.core.mvc" >
+    <Title text="{i18n>title}" class="appTitle"/>
+    <Button text="{i18n>btnText}" press=".onClick"/>
+</mvc:XMLView>
